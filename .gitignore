@@ -27,3 +27,11 @@ scratch/
 # 爬蟲執行日誌
 data/build.log
 data/results/validate.log
+
+# 跨專案協作治理文件（本 repo 為公開 repo，不入版控）
+# 憲章僅供本機 Claude Code session 讀取。
+協作模式憲章_*.md
+
+# 交接報告（內部誠實整理，含執行端自我檢討；不對外發布）
+# ref/ 底下的一級裁決書仍入庫，只排除 handoff。現況一律以實跑與自動生成產物為準。
+ref/*handoff*.md

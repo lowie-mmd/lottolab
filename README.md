@@ -54,7 +54,7 @@ bash scripts/manual_update.sh
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-pytest                                  # 44 tests（含前視保護、合成資料統計驗收、密文檢查）
+pytest                                  # 78 tests（含前視保護、合成資料統計驗收、密文檢查、跨語言對拍）
 
 PYTHONPATH=src python -m scraper.build_draws --full     # 初始化全歷史
 PYTHONPATH=src python -m scraper.build_pre2007          # 北銀延伸層（雙第三方對帳）
