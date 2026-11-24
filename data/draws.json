@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "lotto649",
-    "updated": "2026-11-20T22:00:40.384865+00:00",
+    "updated": "2026-11-24T23:40:39.856264+00:00",
     "sources": [
       "taiwanlottery"
     ]
@@ -109451,6 +109451,56 @@
         },
         "t8": {
           "winners": 37210,
+          "amount": 400
+        }
+      },
+      "data_quality": "full",
+      "promo": null
+    },
+    {
+      "period": "115000108",
+      "date": "2026-11-24",
+      "numbers": [
+        10,
+        11,
+        23,
+        24,
+        33,
+        42
+      ],
+      "special": 40,
+      "sales_amount": 90465650,
+      "prizes": {
+        "t1": {
+          "winners": 0,
+          "amount": 0
+        },
+        "t2": {
+          "winners": 0,
+          "amount": 0
+        },
+        "t3": {
+          "winners": 64,
+          "amount": 24364
+        },
+        "t4": {
+          "winners": 84,
+          "amount": 11933
+        },
+        "t5": {
+          "winners": 2050,
+          "amount": 2000
+        },
+        "t6": {
+          "winners": 2385,
+          "amount": 1000
+        },
+        "t7": {
+          "winners": 20800,
+          "amount": 400
+        },
+        "t8": {
+          "winners": 33950,
           "amount": 400
         }
       },
