@@ -1,5 +1,5 @@
 {
-  "n_draws": 2190,
+  "n_draws": 2191,
   "start_index": 0,
   "n_strategies": 68,
   "groups": [
@@ -12,20 +12,20 @@
   ],
   "summaries": {
     "A00": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 30800,
-      "roi_theoretical": 0.28127853881278536,
+      "roi_theoretical": 0.28115015974440893,
       "total_payout_actual": 25657,
-      "roi_actual": 0.23431050228310502,
-      "actual_periods": 2190,
+      "roi_actual": 0.2342035600182565,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 28,
         "t8": 39,
         "t6": 2,
         "t5": 1
       },
-      "max_drawdown_theoretical": -79000,
+      "max_drawdown_theoretical": -79050,
       "cumulative_curve_theoretical": [
         -50,
         300,
@@ -2216,17 +2216,18 @@
         -78550,
         -78600,
         -78650,
-        -78700
+        -78700,
+        -78750
       ]
     },
     "A01": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 29800,
-      "roi_theoretical": 0.27214611872146116,
+      "roi_theoretical": 0.2720219078046554,
       "total_payout_actual": 32423,
-      "roi_actual": 0.2961004566210046,
-      "actual_periods": 2190,
+      "roi_actual": 0.29596531264262893,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 21,
         "t8": 36,
@@ -4424,24 +4425,25 @@
         -79950,
         -79600,
         -79650,
-        -79700
+        -79700,
+        -79750
       ]
     },
     "A02": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 34600,
-      "roi_theoretical": 0.31598173515981737,
+      "roi_theoretical": 0.31583751711547237,
       "total_payout_actual": 36430,
-      "roi_actual": 0.3326940639269406,
-      "actual_periods": 2190,
+      "roi_actual": 0.33254221816522134,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 24,
         "t8": 25,
         "t5": 5,
         "t6": 5
       },
-      "max_drawdown_theoretical": -74900,
+      "max_drawdown_theoretical": -74950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -6632,24 +6634,25 @@
         -74750,
         -74800,
         -74850,
-        -74900
+        -74900,
+        -74950
       ]
     },
     "A03": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 34600,
-      "roi_theoretical": 0.31598173515981737,
+      "roi_theoretical": 0.31583751711547237,
       "total_payout_actual": 31794,
-      "roi_actual": 0.29035616438356165,
-      "actual_periods": 2190,
+      "roi_actual": 0.29022364217252394,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 27,
         "t8": 42,
         "t6": 3,
         "t5": 2
       },
-      "max_drawdown_theoretical": -74900,
+      "max_drawdown_theoretical": -74950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -8840,24 +8843,25 @@
         -74750,
         -74800,
         -74850,
-        -74900
+        -74900,
+        -74950
       ]
     },
     "A04": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 23600,
-      "roi_theoretical": 0.21552511415525114,
+      "roi_theoretical": 0.21542674577818346,
       "total_payout_actual": 21600,
-      "roi_actual": 0.19726027397260273,
-      "actual_periods": 2190,
+      "roi_actual": 0.1971702418986764,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 32,
         "t7": 17,
         "t6": 2,
         "t5": 1
       },
-      "max_drawdown_theoretical": -85900,
+      "max_drawdown_theoretical": -85950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -11048,17 +11052,18 @@
         -85750,
         -85800,
         -85850,
-        -85900
+        -85900,
+        -85950
       ]
     },
     "A05": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 39800,
-      "roi_theoretical": 0.3634703196347032,
+      "roi_theoretical": 0.3633044272021908,
       "total_payout_actual": 39257,
-      "roi_actual": 0.3585114155251142,
-      "actual_periods": 2190,
+      "roi_actual": 0.35834778639890463,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 31,
         "t8": 46,
@@ -13256,17 +13261,18 @@
         -69550,
         -69600,
         -69650,
-        -69700
+        -69700,
+        -69750
       ]
     },
     "A06": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31800,
-      "roi_theoretical": 0.29041095890410956,
+      "roi_theoretical": 0.29027841168416246,
       "total_payout_actual": 27032,
-      "roi_actual": 0.2468675799086758,
-      "actual_periods": 2190,
+      "roi_actual": 0.24675490643541761,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 35,
         "t7": 37,
@@ -15464,24 +15470,25 @@
         -77550,
         -77600,
         -77650,
-        -77700
+        -77700,
+        -77750
       ]
     },
     "A07": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31400,
-      "roi_theoretical": 0.2867579908675799,
+      "roi_theoretical": 0.2866271109082611,
       "total_payout_actual": 32824,
-      "roi_actual": 0.29976255707762556,
-      "actual_periods": 2190,
+      "roi_actual": 0.2996257416704701,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 40,
         "t7": 21,
         "t5": 2,
         "t6": 3
       },
-      "max_drawdown_theoretical": -78400,
+      "max_drawdown_theoretical": -78450,
       "cumulative_curve_theoretical": [
         -50,
         300,
@@ -17672,17 +17679,18 @@
         -77950,
         -78000,
         -78050,
-        -78100
+        -78100,
+        -78150
       ]
     },
     "A08": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 28200,
-      "roi_theoretical": 0.25753424657534246,
+      "roi_theoretical": 0.25741670470104977,
       "total_payout_actual": 24200,
-      "roi_actual": 0.22100456621004566,
-      "actual_periods": 2190,
+      "roi_actual": 0.2209036969420356,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 33,
         "t7": 25,
@@ -19880,17 +19888,18 @@
         -81150,
         -81200,
         -81250,
-        -81300
+        -81300,
+        -81350
       ]
     },
     "A09": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 34200,
-      "roi_theoretical": 0.31232876712328766,
+      "roi_theoretical": 0.312186216339571,
       "total_payout_actual": 29800,
-      "roi_actual": 0.27214611872146116,
-      "actual_periods": 2190,
+      "roi_actual": 0.2720219078046554,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 43,
         "t7": 25,
@@ -22087,24 +22096,25 @@
         -75550,
         -75600,
         -75650,
-        -75300
+        -75300,
+        -75350
       ]
     },
     "A10": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 35000,
-      "roi_theoretical": 0.319634703196347,
+      "roi_theoretical": 0.3194888178913738,
       "total_payout_actual": 32073,
-      "roi_actual": 0.2929041095890411,
-      "actual_periods": 2190,
+      "roi_actual": 0.2927704244637152,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 25,
         "t8": 40,
         "t6": 3,
         "t5": 3
       },
-      "max_drawdown_theoretical": -75150,
+      "max_drawdown_theoretical": -75200,
       "cumulative_curve_theoretical": [
         -50,
         300,
@@ -24295,24 +24305,25 @@
         -74350,
         -74400,
         -74450,
-        -74500
+        -74500,
+        -74550
       ]
     },
     "A11": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 26800,
-      "roi_theoretical": 0.2447488584474886,
+      "roi_theoretical": 0.2446371519853948,
       "total_payout_actual": 21587,
-      "roi_actual": 0.19714155251141552,
-      "actual_periods": 2190,
+      "roi_actual": 0.1970515746234596,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 25,
         "t8": 27,
         "t6": 4,
         "t5": 1
       },
-      "max_drawdown_theoretical": -82700,
+      "max_drawdown_theoretical": -82750,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -26503,24 +26514,25 @@
         -82550,
         -82600,
         -82650,
-        -82700
+        -82700,
+        -82750
       ]
     },
     "A12": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 32600,
-      "roi_theoretical": 0.29771689497716897,
+      "roi_theoretical": 0.2975810132359653,
       "total_payout_actual": 31376,
-      "roi_actual": 0.2865388127853881,
-      "actual_periods": 2190,
+      "roi_actual": 0.28640803286170696,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 22,
         "t8": 37,
         "t5": 4,
         "t6": 1
       },
-      "max_drawdown_theoretical": -76900,
+      "max_drawdown_theoretical": -76950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -28711,24 +28723,25 @@
         -76750,
         -76800,
         -76850,
-        -76900
+        -76900,
+        -76950
       ]
     },
     "A13": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 38000,
-      "roi_theoretical": 0.3470319634703196,
+      "roi_theoretical": 0.34687357371063443,
       "total_payout_actual": 35612,
-      "roi_actual": 0.32522374429223744,
-      "actual_periods": 2190,
+      "roi_actual": 0.325075308078503,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 42,
         "t7": 28,
         "t5": 4,
         "t6": 2
       },
-      "max_drawdown_theoretical": -72150,
+      "max_drawdown_theoretical": -72200,
       "cumulative_curve_theoretical": [
         350,
         300,
@@ -30919,17 +30932,18 @@
         -71350,
         -71400,
         -71450,
-        -71500
+        -71500,
+        -71550
       ]
     },
     "A14": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 41464,
-      "roi_theoretical": 0.37866666666666665,
+      "roi_theoretical": 0.37849383842994067,
       "total_payout_actual": 49738,
-      "roi_actual": 0.45422831050228313,
-      "actual_periods": 2190,
+      "roi_actual": 0.4540209949794614,
+      "actual_periods": 2191,
       "tier_hits": {
         "t6": 2,
         "t8": 34,
@@ -30937,7 +30951,7 @@
         "t4": 1,
         "t5": 1
       },
-      "max_drawdown_theoretical": -71950,
+      "max_drawdown_theoretical": -72000,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -33128,24 +33142,25 @@
         -67886,
         -67936,
         -67986,
-        -68036
+        -68036,
+        -68086
       ]
     },
     "A15": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 40800,
-      "roi_theoretical": 0.3726027397260274,
+      "roi_theoretical": 0.37243267914194433,
       "total_payout_actual": 35504,
-      "roi_actual": 0.32423744292237444,
-      "actual_periods": 2190,
+      "roi_actual": 0.3240894568690096,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 38,
         "t7": 39,
         "t5": 3,
         "t6": 4
       },
-      "max_drawdown_theoretical": -68700,
+      "max_drawdown_theoretical": -68750,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -35336,24 +35351,25 @@
         -68550,
         -68600,
         -68650,
-        -68700
+        -68700,
+        -68750
       ]
     },
     "A16": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 27400,
-      "roi_theoretical": 0.2502283105022831,
+      "roi_theoretical": 0.2501141031492469,
       "total_payout_actual": 22200,
-      "roi_actual": 0.20273972602739726,
-      "actual_periods": 2190,
+      "roi_actual": 0.2026471930625285,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 25,
         "t7": 31,
         "t6": 3,
         "t5": 1
       },
-      "max_drawdown_theoretical": -82600,
+      "max_drawdown_theoretical": -82650,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -37544,23 +37560,24 @@
         -81950,
         -82000,
         -82050,
-        -82100
+        -82100,
+        -82150
       ]
     },
     "A17": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 30200,
-      "roi_theoretical": 0.27579908675799086,
+      "roi_theoretical": 0.2756732085805568,
       "total_payout_actual": 25400,
-      "roi_actual": 0.2319634703196347,
-      "actual_periods": 2190,
+      "roi_actual": 0.23185759926973984,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 42,
         "t7": 26,
         "t6": 3
       },
-      "max_drawdown_theoretical": -79650,
+      "max_drawdown_theoretical": -79700,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -39751,17 +39768,18 @@
         -79150,
         -79200,
         -79250,
-        -79300
+        -79300,
+        -79350
       ]
     },
     "A18": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 42800,
-      "roi_theoretical": 0.3908675799086758,
+      "roi_theoretical": 0.3906891830214514,
       "total_payout_actual": 41453,
-      "roi_actual": 0.3785662100456621,
-      "actual_periods": 2190,
+      "roi_actual": 0.3783934276586034,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 44,
         "t7": 23,
@@ -41959,23 +41977,24 @@
         -66550,
         -66600,
         -66650,
-        -66700
+        -66700,
+        -66750
       ]
     },
     "A19": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 22800,
-      "roi_theoretical": 0.20821917808219179,
+      "roi_theoretical": 0.20812414422638065,
       "total_payout_actual": 20000,
-      "roi_actual": 0.182648401826484,
-      "actual_periods": 2190,
+      "roi_actual": 0.18256503879507074,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 21,
         "t6": 2,
         "t8": 31
       },
-      "max_drawdown_theoretical": -86700,
+      "max_drawdown_theoretical": -86750,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -44166,24 +44185,25 @@
         -86550,
         -86600,
         -86650,
-        -86700
+        -86700,
+        -86750
       ]
     },
     "A20": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 35600,
-      "roi_theoretical": 0.32511415525114157,
+      "roi_theoretical": 0.32496576905522595,
       "total_payout_actual": 32334,
-      "roi_actual": 0.2952876712328767,
-      "actual_periods": 2190,
+      "roi_actual": 0.29515289821999086,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 38,
         "t7": 31,
         "t5": 2,
         "t6": 4
       },
-      "max_drawdown_theoretical": -73900,
+      "max_drawdown_theoretical": -73950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -46374,24 +46394,25 @@
         -73750,
         -73800,
         -73850,
-        -73900
+        -73900,
+        -73950
       ]
     },
     "A21": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 33600,
-      "roi_theoretical": 0.30684931506849317,
+      "roi_theoretical": 0.30670926517571884,
       "total_payout_actual": 29772,
-      "roi_actual": 0.2718904109589041,
-      "actual_periods": 2190,
+      "roi_actual": 0.2717663167503423,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 31,
         "t7": 33,
         "t5": 2,
         "t6": 4
       },
-      "max_drawdown_theoretical": -75900,
+      "max_drawdown_theoretical": -75950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -48582,23 +48603,24 @@
         -75750,
         -75800,
         -75850,
-        -75900
+        -75900,
+        -75950
       ]
     },
     "A22": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 29600,
-      "roi_theoretical": 0.27031963470319637,
+      "roi_theoretical": 0.2701962574167047,
       "total_payout_actual": 25600,
-      "roi_actual": 0.23378995433789954,
-      "actual_periods": 2190,
+      "roi_actual": 0.23368324965769055,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 43,
         "t7": 26,
         "t5": 1
       },
-      "max_drawdown_theoretical": -79900,
+      "max_drawdown_theoretical": -79950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -50789,17 +50811,18 @@
         -79750,
         -79800,
         -79850,
-        -79900
+        -79900,
+        -79950
       ]
     },
     "A23": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 38200,
-      "roi_theoretical": 0.34885844748858447,
+      "roi_theoretical": 0.3486992240985851,
       "total_payout_actual": 32200,
-      "roi_actual": 0.29406392694063926,
-      "actual_periods": 2190,
+      "roi_actual": 0.2939297124600639,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 34,
         "t8": 39,
@@ -52997,24 +53020,25 @@
         -71150,
         -71200,
         -71250,
-        -71300
+        -71300,
+        -71350
       ]
     },
     "A24": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 97834,
-      "roi_theoretical": 0.8934611872146119,
+      "roi_theoretical": 0.8930534002738476,
       "total_payout_actual": 94233,
-      "roi_actual": 0.8605753424657534,
-      "actual_periods": 2190,
+      "roi_actual": 0.8601825650387951,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 40,
         "t7": 25,
         "t6": 4,
         "t3": 1
       },
-      "max_drawdown_theoretical": -43200,
+      "max_drawdown_theoretical": -43250,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -55205,24 +55229,25 @@
         -11516,
         -11566,
         -11616,
-        -11666
+        -11666,
+        -11716
       ]
     },
     "A25": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 27800,
-      "roi_theoretical": 0.25388127853881276,
+      "roi_theoretical": 0.25376540392514835,
       "total_payout_actual": 27479,
-      "roi_actual": 0.2509497716894977,
-      "actual_periods": 2190,
+      "roi_actual": 0.25083523505248745,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 34,
         "t6": 3,
         "t7": 23,
         "t5": 1
       },
-      "max_drawdown_theoretical": -81700,
+      "max_drawdown_theoretical": -81750,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -57413,20 +57438,21 @@
         -81550,
         -81600,
         -81650,
-        -81700
+        -81700,
+        -81750
       ]
     },
     "A26": {
-      "periods": 2190,
-      "total_cost": 109500,
-      "total_payout_theoretical": 31800,
-      "roi_theoretical": 0.29041095890410956,
-      "total_payout_actual": 27400,
-      "roi_actual": 0.2502283105022831,
-      "actual_periods": 2190,
+      "periods": 2191,
+      "total_cost": 109550,
+      "total_payout_theoretical": 32200,
+      "roi_theoretical": 0.2939297124600639,
+      "total_payout_actual": 27800,
+      "roi_actual": 0.25376540392514835,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 25,
-        "t8": 42,
+        "t8": 43,
         "t6": 5
       },
       "max_drawdown_theoretical": -77700,
@@ -59620,24 +59646,25 @@
         -77550,
         -77600,
         -77650,
-        -77700
+        -77700,
+        -77350
       ]
     },
     "A27": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 36600,
-      "roi_theoretical": 0.33424657534246577,
+      "roi_theoretical": 0.3340940209949795,
       "total_payout_actual": 32729,
-      "roi_actual": 0.29889497716894975,
-      "actual_periods": 2190,
+      "roi_actual": 0.29875855773619353,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 49,
         "t7": 30,
         "t5": 2,
         "t6": 1
       },
-      "max_drawdown_theoretical": -73100,
+      "max_drawdown_theoretical": -73150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -61828,19 +61855,20 @@
         -72750,
         -72800,
         -72850,
-        -72900
+        -72900,
+        -72950
       ]
     },
     "A28": {
-      "periods": 2190,
-      "total_cost": 109500,
-      "total_payout_theoretical": 38200,
-      "roi_theoretical": 0.34885844748858447,
-      "total_payout_actual": 36544,
-      "roi_actual": 0.3337351598173516,
-      "actual_periods": 2190,
+      "periods": 2191,
+      "total_cost": 109550,
+      "total_payout_theoretical": 38600,
+      "roi_theoretical": 0.35235052487448654,
+      "total_payout_actual": 36944,
+      "roi_actual": 0.3372341396622547,
+      "actual_periods": 2191,
       "tier_hits": {
-        "t8": 51,
+        "t8": 52,
         "t7": 22,
         "t5": 3,
         "t6": 3
@@ -64036,19 +64064,20 @@
         -71150,
         -71200,
         -71250,
-        -71300
+        -71300,
+        -70950
       ]
     },
     "A29": {
-      "periods": 2190,
-      "total_cost": 109500,
-      "total_payout_theoretical": 25400,
-      "roi_theoretical": 0.2319634703196347,
-      "total_payout_actual": 22600,
-      "roi_actual": 0.20639269406392693,
-      "actual_periods": 2190,
+      "periods": 2191,
+      "total_cost": 109550,
+      "total_payout_theoretical": 25800,
+      "roi_theoretical": 0.23550890004564126,
+      "total_payout_actual": 23000,
+      "roi_actual": 0.20994979461433136,
+      "actual_periods": 2191,
       "tier_hits": {
-        "t8": 32,
+        "t8": 33,
         "t7": 24,
         "t6": 3
       },
@@ -66243,24 +66272,25 @@
         -83950,
         -84000,
         -84050,
-        -84100
+        -84100,
+        -83750
       ]
     },
     "A30": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 32600,
-      "roi_theoretical": 0.29771689497716897,
+      "roi_theoretical": 0.2975810132359653,
       "total_payout_actual": 32174,
-      "roi_actual": 0.29382648401826483,
-      "actual_periods": 2190,
+      "roi_actual": 0.2936923779096303,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 26,
         "t7": 33,
         "t5": 4,
         "t6": 1
       },
-      "max_drawdown_theoretical": -76900,
+      "max_drawdown_theoretical": -76950,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -68451,17 +68481,18 @@
         -76750,
         -76800,
         -76850,
-        -76900
+        -76900,
+        -76950
       ]
     },
     "A31": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 94234,
-      "roi_theoretical": 0.8605844748858448,
+      "roi_theoretical": 0.8601916932907349,
       "total_payout_actual": 68649,
-      "roi_actual": 0.6269315068493151,
-      "actual_periods": 2190,
+      "roi_actual": 0.6266453674121406,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 22,
         "t8": 29,
@@ -68469,7 +68500,7 @@
         "t3": 1,
         "t5": 2
       },
-      "max_drawdown_theoretical": -50750,
+      "max_drawdown_theoretical": -50800,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -70660,17 +70691,18 @@
         -15116,
         -15166,
         -15216,
-        -15266
+        -15266,
+        -15316
       ]
     },
     "A32": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 48664,
-      "roi_theoretical": 0.4444200913242009,
+      "roi_theoretical": 0.4442172523961661,
       "total_payout_actual": 61433,
-      "roi_actual": 0.5610319634703196,
-      "actual_periods": 2190,
+      "roi_actual": 0.5607759014148791,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 33,
         "t7": 28,
@@ -70678,7 +70710,7 @@
         "t5": 2,
         "t6": 4
       },
-      "max_drawdown_theoretical": -60836,
+      "max_drawdown_theoretical": -60886,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -72869,21 +72901,22 @@
         -60686,
         -60736,
         -60786,
-        -60836
+        -60836,
+        -60886
       ]
     },
     "A33": {
-      "periods": 2190,
-      "total_cost": 109500,
-      "total_payout_theoretical": 34000,
-      "roi_theoretical": 0.3105022831050228,
-      "total_payout_actual": 30400,
-      "roi_actual": 0.2776255707762557,
-      "actual_periods": 2190,
+      "periods": 2191,
+      "total_cost": 109550,
+      "total_payout_theoretical": 34400,
+      "roi_theoretical": 0.3140118667275217,
+      "total_payout_actual": 30800,
+      "roi_actual": 0.28115015974440893,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 30,
         "t6": 4,
-        "t8": 40,
+        "t8": 41,
         "t5": 1
       },
       "max_drawdown_theoretical": -75500,
@@ -75077,23 +75110,24 @@
         -75350,
         -75400,
         -75450,
-        -75500
+        -75500,
+        -75150
       ]
     },
     "A34": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 28400,
-      "roi_theoretical": 0.2593607305936073,
+      "roi_theoretical": 0.25924235508900045,
       "total_payout_actual": 24800,
-      "roi_actual": 0.2264840182648402,
-      "actual_periods": 2190,
+      "roi_actual": 0.22638064810588773,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 35,
         "t7": 31,
         "t5": 1
       },
-      "max_drawdown_theoretical": -81100,
+      "max_drawdown_theoretical": -81150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -77284,24 +77318,25 @@
         -80950,
         -81000,
         -81050,
-        -81100
+        -81100,
+        -81150
       ]
     },
     "A35": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31400,
-      "roi_theoretical": 0.2867579908675799,
+      "roi_theoretical": 0.2866271109082611,
       "total_payout_actual": 31610,
-      "roi_actual": 0.288675799086758,
-      "actual_periods": 2190,
+      "roi_actual": 0.28854404381560933,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 31,
         "t5": 2,
         "t6": 3,
         "t7": 30
       },
-      "max_drawdown_theoretical": -80100,
+      "max_drawdown_theoretical": -80150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -79492,24 +79527,25 @@
         -77950,
         -78000,
         -78050,
-        -78100
+        -78100,
+        -78150
       ]
     },
     "A36": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 38200,
-      "roi_theoretical": 0.34885844748858447,
+      "roi_theoretical": 0.3486992240985851,
       "total_payout_actual": 40308,
-      "roi_actual": 0.36810958904109586,
-      "actual_periods": 2190,
+      "roi_actual": 0.3679415791875856,
+      "actual_periods": 2191,
       "tier_hits": {
         "t5": 2,
         "t6": 5,
         "t8": 41,
         "t7": 32
       },
-      "max_drawdown_theoretical": -71950,
+      "max_drawdown_theoretical": -72000,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -81700,17 +81736,18 @@
         -71150,
         -71200,
         -71250,
-        -71300
+        -71300,
+        -71350
       ]
     },
     "A37": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31000,
-      "roi_theoretical": 0.2831050228310502,
+      "roi_theoretical": 0.2829758101323597,
       "total_payout_actual": 27387,
-      "roi_actual": 0.25010958904109587,
-      "actual_periods": 2190,
+      "roi_actual": 0.24999543587403011,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 26,
         "t8": 44,
@@ -83907,20 +83944,21 @@
         -78750,
         -78800,
         -78850,
-        -78500
+        -78500,
+        -78550
       ]
     },
     "A38": {
-      "periods": 2190,
-      "total_cost": 109500,
-      "total_payout_theoretical": 38400,
-      "roi_theoretical": 0.3506849315068493,
-      "total_payout_actual": 36284,
-      "roi_actual": 0.3313607305936073,
-      "actual_periods": 2190,
+      "periods": 2191,
+      "total_cost": 109550,
+      "total_payout_theoretical": 38800,
+      "roi_theoretical": 0.3541761752624372,
+      "total_payout_actual": 36684,
+      "roi_actual": 0.33486079415791875,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 50,
-        "t7": 21,
+        "t7": 22,
         "t6": 4,
         "t5": 3
       },
@@ -86115,23 +86153,24 @@
         -70950,
         -71000,
         -71050,
-        -71100
+        -71100,
+        -70750
       ]
     },
     "A39": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 25600,
-      "roi_theoretical": 0.23378995433789954,
+      "roi_theoretical": 0.23368324965769055,
       "total_payout_actual": 21200,
-      "roi_actual": 0.19360730593607306,
-      "actual_periods": 2190,
+      "roi_actual": 0.19351894112277498,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 31,
         "t7": 28,
         "t5": 1
       },
-      "max_drawdown_theoretical": -84150,
+      "max_drawdown_theoretical": -84200,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -88322,24 +88361,25 @@
         -83750,
         -83800,
         -83850,
-        -83900
+        -83900,
+        -83950
       ]
     },
     "A40": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 30000,
-      "roi_theoretical": 0.273972602739726,
+      "roi_theoretical": 0.2738475581926061,
       "total_payout_actual": 27190,
-      "roi_actual": 0.24831050228310503,
-      "actual_periods": 2190,
+      "roi_actual": 0.2481971702418987,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 29,
         "t8": 26,
         "t5": 3,
         "t6": 2
       },
-      "max_drawdown_theoretical": -79500,
+      "max_drawdown_theoretical": -79550,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -90530,23 +90570,24 @@
         -79350,
         -79400,
         -79450,
-        -79500
+        -79500,
+        -79550
       ]
     },
     "A41": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 30800,
-      "roi_theoretical": 0.28127853881278536,
+      "roi_theoretical": 0.28115015974440893,
       "total_payout_actual": 28000,
-      "roi_actual": 0.2557077625570776,
-      "actual_periods": 2190,
+      "roi_actual": 0.25559105431309903,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 49,
         "t7": 23,
         "t6": 2
       },
-      "max_drawdown_theoretical": -78700,
+      "max_drawdown_theoretical": -78750,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -92737,24 +92778,25 @@
         -78550,
         -78600,
         -78650,
-        -78700
+        -78700,
+        -78750
       ]
     },
     "A42": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31400,
-      "roi_theoretical": 0.2867579908675799,
+      "roi_theoretical": 0.2866271109082611,
       "total_payout_actual": 29731,
-      "roi_actual": 0.27151598173515984,
-      "actual_periods": 2190,
+      "roi_actual": 0.27139205842081243,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 24,
         "t8": 37,
         "t5": 2,
         "t6": 3
       },
-      "max_drawdown_theoretical": -78100,
+      "max_drawdown_theoretical": -78150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -94945,24 +94987,25 @@
         -77950,
         -78000,
         -78050,
-        -78100
+        -78100,
+        -78150
       ]
     },
     "A43": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 36800,
-      "roi_theoretical": 0.3360730593607306,
+      "roi_theoretical": 0.33591967138293016,
       "total_payout_actual": 34314,
-      "roi_actual": 0.3133698630136986,
-      "actual_periods": 2190,
+      "roi_actual": 0.31322683706070287,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 43,
         "t7": 29,
         "t6": 4,
         "t5": 2
       },
-      "max_drawdown_theoretical": -72700,
+      "max_drawdown_theoretical": -72750,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -97153,23 +97196,24 @@
         -72550,
         -72600,
         -72650,
-        -72700
+        -72700,
+        -72750
       ]
     },
     "A44": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 32400,
-      "roi_theoretical": 0.2958904109589041,
+      "roi_theoretical": 0.2957553628480146,
       "total_payout_actual": 29200,
-      "roi_actual": 0.26666666666666666,
-      "actual_periods": 2190,
+      "roi_actual": 0.2665449566408033,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 29,
         "t8": 37,
         "t6": 6
       },
-      "max_drawdown_theoretical": -77100,
+      "max_drawdown_theoretical": -77150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -99360,24 +99404,25 @@
         -76950,
         -77000,
         -77050,
-        -77100
+        -77100,
+        -77150
       ]
     },
     "A45": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 34800,
-      "roi_theoretical": 0.3178082191780822,
+      "roi_theoretical": 0.3176631675034231,
       "total_payout_actual": 30722,
-      "roi_actual": 0.2805662100456621,
-      "actual_periods": 2190,
+      "roi_actual": 0.2804381560931082,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 31,
         "t7": 41,
         "t6": 2,
         "t5": 2
       },
-      "max_drawdown_theoretical": -74850,
+      "max_drawdown_theoretical": -74900,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -101568,17 +101613,18 @@
         -74550,
         -74600,
         -74650,
-        -74700
+        -74700,
+        -74750
       ]
     },
     "A46": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 113298,
-      "roi_theoretical": 1.0346849315068494,
+      "roi_theoretical": 1.0342126882701963,
       "total_payout_actual": 98632,
-      "roi_actual": 0.9007488584474885,
-      "actual_periods": 2190,
+      "roi_actual": 0.9003377453217709,
+      "actual_periods": 2191,
       "tier_hits": {
         "t6": 4,
         "t8": 43,
@@ -103777,24 +103823,25 @@
         3948,
         3898,
         3848,
-        3798
+        3798,
+        3748
       ]
     },
     "A47": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31000,
-      "roi_theoretical": 0.2831050228310502,
+      "roi_theoretical": 0.2829758101323597,
       "total_payout_actual": 28416,
-      "roi_actual": 0.2595068493150685,
-      "actual_periods": 2190,
+      "roi_actual": 0.2593884071200365,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 27,
         "t7": 28,
         "t6": 5,
         "t5": 2
       },
-      "max_drawdown_theoretical": -78950,
+      "max_drawdown_theoretical": -79000,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -105985,24 +106032,25 @@
         -78350,
         -78400,
         -78450,
-        -78500
+        -78500,
+        -78550
       ]
     },
     "A48": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 28000,
-      "roi_theoretical": 0.2557077625570776,
+      "roi_theoretical": 0.25559105431309903,
       "total_payout_actual": 22400,
-      "roi_actual": 0.2045662100456621,
-      "actual_periods": 2190,
+      "roi_actual": 0.20447284345047922,
+      "actual_periods": 2191,
       "tier_hits": {
         "t6": 2,
         "t8": 28,
         "t7": 32,
         "t5": 1
       },
-      "max_drawdown_theoretical": -81500,
+      "max_drawdown_theoretical": -81550,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -108193,24 +108241,25 @@
         -81350,
         -81400,
         -81450,
-        -81500
+        -81500,
+        -81550
       ]
     },
     "A49": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31200,
-      "roi_theoretical": 0.28493150684931506,
+      "roi_theoretical": 0.28480146052031036,
       "total_payout_actual": 29135,
-      "roi_actual": 0.2660730593607306,
-      "actual_periods": 2190,
+      "roi_actual": 0.2659516202647193,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 37,
         "t7": 26,
         "t6": 2,
         "t5": 2
       },
-      "max_drawdown_theoretical": -78300,
+      "max_drawdown_theoretical": -78350,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -110401,24 +110450,25 @@
         -78150,
         -78200,
         -78250,
-        -78300
+        -78300,
+        -78350
       ]
     },
     "B01": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 38400,
-      "roi_theoretical": 0.3506849315068493,
+      "roi_theoretical": 0.35052487448653585,
       "total_payout_actual": 36142,
-      "roi_actual": 0.3300639269406393,
-      "actual_periods": 2190,
+      "roi_actual": 0.32991328160657235,
+      "actual_periods": 2191,
       "tier_hits": {
         "t6": 4,
         "t7": 29,
         "t5": 3,
         "t8": 42
       },
-      "max_drawdown_theoretical": -71100,
+      "max_drawdown_theoretical": -71150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -112609,23 +112659,24 @@
         -70950,
         -71000,
         -71050,
-        -71100
+        -71100,
+        -71150
       ]
     },
     "B02": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 31200,
-      "roi_theoretical": 0.28493150684931506,
+      "roi_theoretical": 0.28480146052031036,
       "total_payout_actual": 29200,
-      "roi_actual": 0.26666666666666666,
-      "actual_periods": 2190,
+      "roi_actual": 0.2665449566408033,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 37,
         "t7": 31,
         "t6": 4
       },
-      "max_drawdown_theoretical": -78300,
+      "max_drawdown_theoretical": -78350,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -114816,24 +114867,25 @@
         -78150,
         -78200,
         -78250,
-        -78300
+        -78300,
+        -78350
       ]
     },
     "B03": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 35400,
-      "roi_theoretical": 0.3232876712328767,
+      "roi_theoretical": 0.3231401186672752,
       "total_payout_actual": 30392,
-      "roi_actual": 0.2775525114155251,
-      "actual_periods": 2190,
+      "roi_actual": 0.2774258329529895,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 34,
         "t5": 4,
         "t8": 27,
         "t6": 3
       },
-      "max_drawdown_theoretical": -74100,
+      "max_drawdown_theoretical": -74150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -117024,24 +117076,25 @@
         -73950,
         -74000,
         -74050,
-        -74100
+        -74100,
+        -74150
       ]
     },
     "B04": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 32400,
-      "roi_theoretical": 0.2958904109589041,
+      "roi_theoretical": 0.2957553628480146,
       "total_payout_actual": 30706,
-      "roi_actual": 0.2804200913242009,
-      "actual_periods": 2190,
+      "roi_actual": 0.2802921040620721,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 32,
         "t8": 29,
         "t5": 3,
         "t6": 2
       },
-      "max_drawdown_theoretical": -77100,
+      "max_drawdown_theoretical": -77150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -119232,17 +119285,18 @@
         -76950,
         -77000,
         -77050,
-        -77100
+        -77100,
+        -77150
       ]
     },
     "B05": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 34400,
-      "roi_theoretical": 0.3141552511415525,
+      "roi_theoretical": 0.3140118667275217,
       "total_payout_actual": 32679,
-      "roi_actual": 0.2984383561643836,
-      "actual_periods": 2190,
+      "roi_actual": 0.29830214513920583,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 41,
         "t6": 2,
@@ -121440,23 +121494,24 @@
         -74950,
         -75000,
         -75050,
-        -75100
+        -75100,
+        -75150
       ]
     },
     "C01": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 28200,
-      "roi_theoretical": 0.25753424657534246,
+      "roi_theoretical": 0.25741670470104977,
       "total_payout_actual": 24600,
-      "roi_actual": 0.22465753424657534,
-      "actual_periods": 2190,
+      "roi_actual": 0.22455499771793702,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 26,
         "t8": 37,
         "t6": 3
       },
-      "max_drawdown_theoretical": -81500,
+      "max_drawdown_theoretical": -81550,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -123647,24 +123702,25 @@
         -81150,
         -81200,
         -81250,
-        -81300
+        -81300,
+        -81350
       ]
     },
     "C02": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 29000,
-      "roi_theoretical": 0.2648401826484018,
+      "roi_theoretical": 0.26471930625285256,
       "total_payout_actual": 28275,
-      "roi_actual": 0.2582191780821918,
-      "actual_periods": 2190,
+      "roi_actual": 0.25810132359653126,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 17,
         "t8": 33,
         "t5": 3,
         "t6": 3
       },
-      "max_drawdown_theoretical": -80500,
+      "max_drawdown_theoretical": -80550,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -125855,24 +125911,25 @@
         -80350,
         -80400,
         -80450,
-        -80500
+        -80500,
+        -80550
       ]
     },
     "C03": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 36400,
-      "roi_theoretical": 0.3324200913242009,
+      "roi_theoretical": 0.33226837060702874,
       "total_payout_actual": 35782,
-      "roi_actual": 0.32677625570776253,
-      "actual_periods": 2190,
+      "roi_actual": 0.3266271109082611,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 37,
         "t5": 4,
         "t7": 29,
         "t6": 2
       },
-      "max_drawdown_theoretical": -73100,
+      "max_drawdown_theoretical": -73150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -128063,24 +128120,25 @@
         -72950,
         -73000,
         -73050,
-        -73100
+        -73100,
+        -73150
       ]
     },
     "D01": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 29400,
-      "roi_theoretical": 0.2684931506849315,
+      "roi_theoretical": 0.268370607028754,
       "total_payout_actual": 24752,
-      "roi_actual": 0.22604566210045662,
-      "actual_periods": 2190,
+      "roi_actual": 0.22594249201277955,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 28,
         "t8": 38,
         "t5": 1,
         "t6": 1
       },
-      "max_drawdown_theoretical": -80100,
+      "max_drawdown_theoretical": -80150,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -130271,17 +130329,18 @@
         -79950,
         -80000,
         -80050,
-        -80100
+        -80100,
+        -80150
       ]
     },
     "D02": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 35000,
-      "roi_theoretical": 0.319634703196347,
+      "roi_theoretical": 0.3194888178913738,
       "total_payout_actual": 33104,
-      "roi_actual": 0.30231963470319634,
-      "actual_periods": 2190,
+      "roi_actual": 0.3021816522136011,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 40,
         "t7": 30,
@@ -132479,24 +132538,25 @@
         -74350,
         -74400,
         -74450,
-        -74500
+        -74500,
+        -74550
       ]
     },
     "D03": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 22800,
-      "roi_theoretical": 0.20821917808219179,
+      "roi_theoretical": 0.20812414422638065,
       "total_payout_actual": 20000,
-      "roi_actual": 0.182648401826484,
-      "actual_periods": 2190,
+      "roi_actual": 0.18256503879507074,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 27,
         "t6": 2,
         "t7": 20,
         "t5": 1
       },
-      "max_drawdown_theoretical": -86700,
+      "max_drawdown_theoretical": -86750,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -134687,24 +134747,25 @@
         -86550,
         -86600,
         -86650,
-        -86700
+        -86700,
+        -86750
       ]
     },
     "E01": {
-      "periods": 2190,
-      "total_cost": 766500,
+      "periods": 2191,
+      "total_cost": 766850,
       "total_payout_theoretical": 281800,
-      "roi_theoretical": 0.36764514024788,
+      "roi_theoretical": 0.3674773423746495,
       "total_payout_actual": 241017,
-      "roi_actual": 0.31443835616438354,
-      "actual_periods": 2190,
+      "roi_actual": 0.31429484253765405,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 265,
         "t6": 33,
         "t8": 267,
         "t5": 18
       },
-      "max_drawdown_theoretical": -484700,
+      "max_drawdown_theoretical": -485050,
       "cumulative_curve_theoretical": [
         -350,
         -700,
@@ -136895,17 +136956,18 @@
         -483650,
         -484000,
         -484350,
-        -484700
+        -484700,
+        -485050
       ]
     },
     "E02": {
-      "periods": 2190,
-      "total_cost": 3066000,
+      "periods": 2191,
+      "total_cost": 3067400,
       "total_payout_theoretical": 979902,
-      "roi_theoretical": 0.3196027397260274,
+      "roi_theoretical": 0.31945686900958464,
       "total_payout_actual": 899474,
-      "roi_actual": 0.29337051532941943,
-      "actual_periods": 2190,
+      "roi_actual": 0.2932366173306383,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 792,
         "t7": 774,
@@ -139104,17 +139166,18 @@
         -2085898,
         -2087298,
         -2088698,
-        -2086098
+        -2086098,
+        -2087498
       ]
     },
     "E03": {
-      "periods": 2190,
-      "total_cost": 3066000,
+      "periods": 2191,
+      "total_cost": 3067400,
       "total_payout_theoretical": 915592,
-      "roi_theoretical": 0.2986275277234181,
+      "roi_theoretical": 0.2984912303579579,
       "total_payout_actual": 819622,
-      "roi_actual": 0.2673261578604044,
-      "actual_periods": 2190,
+      "roi_actual": 0.26720414683445265,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 776,
         "t6": 72,
@@ -139122,7 +139185,7 @@
         "t5": 45,
         "t4": 3
       },
-      "max_drawdown_theoretical": -2150408,
+      "max_drawdown_theoretical": -2151808,
       "cumulative_curve_theoretical": [
         -1400,
         -2800,
@@ -141313,24 +141376,25 @@
         -2146208,
         -2147608,
         -2149008,
-        -2150408
+        -2150408,
+        -2151808
       ]
     },
     "E04": {
-      "periods": 2190,
-      "total_cost": 3066000,
+      "periods": 2191,
+      "total_cost": 3067400,
       "total_payout_theoretical": 868800,
-      "roi_theoretical": 0.2833659491193738,
+      "roi_theoretical": 0.2832366173306383,
       "total_payout_actual": 790620,
-      "roi_actual": 0.257866927592955,
-      "actual_periods": 2190,
+      "roi_actual": 0.25774923387885507,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 946,
         "t7": 836,
         "t6": 108,
         "t5": 24
       },
-      "max_drawdown_theoretical": -2197200,
+      "max_drawdown_theoretical": -2198600,
       "cumulative_curve_theoretical": [
         -1400,
         -2800,
@@ -143521,17 +143585,18 @@
         -2193000,
         -2194400,
         -2195800,
-        -2197200
+        -2197200,
+        -2198600
       ]
     },
     "E05": {
-      "periods": 2190,
-      "total_cost": 3066000,
+      "periods": 2191,
+      "total_cost": 3067400,
       "total_payout_theoretical": 1186694,
-      "roi_theoretical": 0.38704957599478146,
+      "roi_theoretical": 0.3868729216926387,
       "total_payout_actual": 1072264,
-      "roi_actual": 0.3497273320287019,
-      "actual_periods": 2190,
+      "roi_actual": 0.3495677120688531,
+      "actual_periods": 2191,
       "tier_hits": {
         "t7": 784,
         "t8": 1012,
@@ -143540,7 +143605,7 @@
         "t4": 3,
         "t3": 3
       },
-      "max_drawdown_theoretical": -1879306,
+      "max_drawdown_theoretical": -1880706,
       "cumulative_curve_theoretical": [
         -1400,
         -2800,
@@ -145731,24 +145796,25 @@
         -1875106,
         -1876506,
         -1877906,
-        -1879306
+        -1879306,
+        -1880706
       ]
     },
     "F01": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 38600,
-      "roi_theoretical": 0.35251141552511417,
+      "roi_theoretical": 0.35235052487448654,
       "total_payout_actual": 40107,
-      "roi_actual": 0.36627397260273975,
-      "actual_periods": 2190,
+      "roi_actual": 0.3661068005476951,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 53,
         "t6": 5,
         "t7": 26,
         "t5": 1
       },
-      "max_drawdown_theoretical": -72400,
+      "max_drawdown_theoretical": -72450,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -147939,24 +148005,25 @@
         -70750,
         -70800,
         -70850,
-        -70900
+        -70900,
+        -70950
       ]
     },
     "F02": {
-      "periods": 2190,
-      "total_cost": 109500,
+      "periods": 2191,
+      "total_cost": 109550,
       "total_payout_theoretical": 43200,
-      "roi_theoretical": 0.39452054794520547,
+      "roi_theoretical": 0.3943404837973528,
       "total_payout_actual": 37200,
-      "roi_actual": 0.33972602739726027,
-      "actual_periods": 2190,
+      "roi_actual": 0.3395709721588316,
+      "actual_periods": 2191,
       "tier_hits": {
         "t8": 49,
         "t7": 34,
         "t6": 6,
         "t5": 2
       },
-      "max_drawdown_theoretical": -66300,
+      "max_drawdown_theoretical": -66350,
       "cumulative_curve_theoretical": [
         -50,
         -100,
@@ -150147,7 +150214,8 @@
         -66150,
         -66200,
         -66250,
-        -66300
+        -66300,
+        -66350
       ]
     }
   }
