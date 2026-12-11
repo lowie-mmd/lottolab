@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "lotto649",
-    "updated": "2026-11-27T23:01:50.121278+00:00",
+    "updated": "2026-12-11T08:54:16.658901+00:00",
     "sources": [
       "taiwanlottery"
     ]
@@ -109551,6 +109551,156 @@
         },
         "t8": {
           "winners": 31281,
+          "amount": 400
+        }
+      },
+      "data_quality": "full",
+      "promo": null
+    },
+    {
+      "period": "115000110",
+      "date": "2026-12-01",
+      "numbers": [
+        8,
+        27,
+        32,
+        35,
+        40,
+        42
+      ],
+      "special": 26,
+      "sales_amount": 95588900,
+      "prizes": {
+        "t1": {
+          "winners": 0,
+          "amount": 0
+        },
+        "t2": {
+          "winners": 1,
+          "amount": 1783208
+        },
+        "t3": {
+          "winners": 27,
+          "amount": 71125
+        },
+        "t4": {
+          "winners": 72,
+          "amount": 17146
+        },
+        "t5": {
+          "winners": 1537,
+          "amount": 2000
+        },
+        "t6": {
+          "winners": 2239,
+          "amount": 1000
+        },
+        "t7": {
+          "winners": 23185,
+          "amount": 400
+        },
+        "t8": {
+          "winners": 28772,
+          "amount": 400
+        }
+      },
+      "data_quality": "full",
+      "promo": null
+    },
+    {
+      "period": "115000111",
+      "date": "2026-12-04",
+      "numbers": [
+        13,
+        18,
+        27,
+        28,
+        35,
+        42
+      ],
+      "special": 44,
+      "sales_amount": 94605250,
+      "prizes": {
+        "t1": {
+          "winners": 0,
+          "amount": 0
+        },
+        "t2": {
+          "winners": 3,
+          "amount": 599424
+        },
+        "t3": {
+          "winners": 31,
+          "amount": 62471
+        },
+        "t4": {
+          "winners": 69,
+          "amount": 18042
+        },
+        "t5": {
+          "winners": 1669,
+          "amount": 2000
+        },
+        "t6": {
+          "winners": 1924,
+          "amount": 1000
+        },
+        "t7": {
+          "winners": 19703,
+          "amount": 400
+        },
+        "t8": {
+          "winners": 30425,
+          "amount": 400
+        }
+      },
+      "data_quality": "full",
+      "promo": null
+    },
+    {
+      "period": "115000112",
+      "date": "2026-12-08",
+      "numbers": [
+        7,
+        12,
+        13,
+        40,
+        44,
+        45
+      ],
+      "special": 33,
+      "sales_amount": 97564400,
+      "prizes": {
+        "t1": {
+          "winners": 0,
+          "amount": 0
+        },
+        "t2": {
+          "winners": 0,
+          "amount": 0
+        },
+        "t3": {
+          "winners": 25,
+          "amount": 79766
+        },
+        "t4": {
+          "winners": 83,
+          "amount": 15445
+        },
+        "t5": {
+          "winners": 1573,
+          "amount": 2000
+        },
+        "t6": {
+          "winners": 2178,
+          "amount": 1000
+        },
+        "t7": {
+          "winners": 22964,
+          "amount": 400
+        },
+        "t8": {
+          "winners": 29096,
           "amount": 400
         }
       },
