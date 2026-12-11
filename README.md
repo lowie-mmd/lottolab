@@ -29,7 +29,7 @@
 | M4 統計 | permutation test + FDR、卡方硬體審計、合成資料驗收 | ✅ |
 | M5 私人加密層 | WebCrypto AES-256-GCM、engine.js、網頁編輯器、add_bet.py | ✅ |
 | M6 展示層 | 公開 dashboard（白話化）＋策略卡＋試玩沙盒＋名詞索引＋技術報告（學術切片） | ✅ |
-| M7 自動化 | GitHub Actions 每日冪等更新 | ✅ |
+| M7 自動化 | 開獎資料手動推送 → GitHub Actions 自動回測（台彩 API 自 2026-12 起擋雲端，見下） | ✅ |
 
 ## 怎麼用（不用寫程式）
 
@@ -37,6 +37,17 @@
 - **追蹤自己的投注**：開 [私人分析頁](https://lowie-mmd.github.io/lottolab/personal.html) →
   輸入密語 → 網頁上新增號碼 → 下載 `bets.enc` → 上傳到 GitHub `data/private/`。
   號碼全程加密，任何人看原始碼都看不到。詳見 [使用說明](https://lowie-mmd.github.io/lottolab/guide.html)。
+
+## 更新開獎資料（每週，約兩次）
+
+台彩 API 自 2026-12-02 起拒絕 GitHub 雲端主機，雲端無法自己抓資料，改成在自己電腦更新：
+
+```bash
+bash scripts/manual_update.sh
+```
+
+它會抓新開獎；有新期數就提交 `data/draws.json` 並推上 GitHub，雲端流程接著自動跑測試、回測並更新網站。
+沒有新期數就什麼都不做。第一次使用前先 `pip install requests`（或照下方開發環境裝齊依賴）。
 
 ## 開發環境
 
