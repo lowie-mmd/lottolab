@@ -1,8 +1,8 @@
 {
-  "n_periods": 2194,
+  "n_periods": 2195,
   "first_period": "96000001",
-  "last_period": "115000112",
-  "last_date": "2026-12-08",
+  "last_period": "115000113",
+  "last_date": "2026-12-11",
   "prospective_start_period": "115000072",
   "n_strategies": 68
 }
