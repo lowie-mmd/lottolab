@@ -1,136 +1,136 @@
 {
-  "n_draws": 2195,
+  "n_draws": 2196,
   "single_number": {
-    "chi2": 36.463629460895994,
-    "p_value": 0.7677693525539538,
+    "chi2": 36.26836672738313,
+    "p_value": 0.7686859428380969,
     "df": 48,
-    "total_observations": 13170,
-    "expected_per_number": 268.7755102040816,
+    "total_observations": 13176,
+    "expected_per_number": 268.8979591836735,
     "z_sd_factor": 0.877551,
     "mc_calibrated": true,
     "top_deviations": [
       {
         "number": 6,
         "observed": 236,
-        "z": -2.134
+        "z": -2.142
       },
       {
         "number": 8,
         "observed": 300,
-        "z": 2.033
+        "z": 2.025
       },
       {
         "number": 17,
         "observed": 240,
-        "z": -1.874
+        "z": -1.881
       },
       {
         "number": 4,
         "observed": 240,
-        "z": -1.874
+        "z": -1.881
       },
       {
         "number": 9,
         "observed": 241,
-        "z": -1.809
+        "z": -1.816
       },
       {
         "number": 15,
         "observed": 294,
-        "z": 1.642
+        "z": 1.634
       },
       {
         "number": 35,
         "observed": 291,
-        "z": 1.447
+        "z": 1.439
       },
       {
         "number": 2,
         "observed": 291,
-        "z": 1.447
+        "z": 1.439
       },
       {
         "number": 23,
         "observed": 290,
-        "z": 1.382
+        "z": 1.374
       },
       {
         "number": 24,
         "observed": 248,
-        "z": -1.353
+        "z": -1.36
       }
     ],
     "n_sim": 12000,
-    "p_analytic_scaled_chi2": 0.763361
+    "p_analytic_scaled_chi2": 0.770963
   },
   "special_number": {
-    "chi2": 66.79088838268794,
-    "p_value": 0.037634170046574274,
+    "chi2": 66.43442622950819,
+    "p_value": 0.04009960148338952,
     "df": 48,
-    "total_observations": 2195,
-    "expected_per_number": 44.795918367346935,
+    "total_observations": 2196,
+    "expected_per_number": 44.816326530612244,
     "z_sd_factor": 0.979592,
     "mc_calibrated": false,
     "top_deviations": [
       {
         "number": 31,
         "observed": 63,
-        "z": 2.748
+        "z": 2.744
       },
       {
         "number": 24,
         "observed": 63,
-        "z": 2.748
+        "z": 2.744
       },
       {
         "number": 17,
         "observed": 29,
-        "z": -2.385
+        "z": -2.387
       },
       {
         "number": 23,
         "observed": 30,
-        "z": -2.234
+        "z": -2.236
       },
       {
         "number": 41,
         "observed": 58,
-        "z": 1.993
+        "z": 1.99
       },
       {
         "number": 20,
         "observed": 33,
-        "z": -1.781
+        "z": -1.783
       },
       {
         "number": 1,
         "observed": 33,
-        "z": -1.781
+        "z": -1.783
       },
       {
         "number": 44,
         "observed": 34,
-        "z": -1.63
+        "z": -1.632
       },
       {
         "number": 25,
         "observed": 34,
-        "z": -1.63
+        "z": -1.632
       },
       {
         "number": 42,
         "observed": 55,
-        "z": 1.54
+        "z": 1.537
       }
     ]
   },
   "pair_cooccurrence": {
     "test": "pair_cooccurrence",
-    "n_draws": 2195,
-    "expected_per_pair": 27.997448979591837,
-    "chi2": 1064.8467425968158,
+    "n_draws": 2196,
+    "expected_per_pair": 28.010204081632654,
+    "chi2": 1062.8939890710344,
     "df": 1175,
-    "p_value": 0.9530872427297725,
+    "p_value": 0.9565036246979418,
     "n_pairs": 1176,
     "n_sim": 12000,
     "mc_calibrated": true,
@@ -141,7 +141,7 @@
           30
         ],
         "observed": 47,
-        "z": 3.591
+        "z": 3.588
       },
       {
         "pair": [
@@ -149,7 +149,7 @@
           16
         ],
         "observed": 12,
-        "z": -3.023
+        "z": -3.025
       },
       {
         "pair": [
@@ -157,39 +157,7 @@
           43
         ],
         "observed": 43,
-        "z": 2.835
-      },
-      {
-        "pair": [
-          16,
-          41
-        ],
-        "observed": 42,
-        "z": 2.646
-      },
-      {
-        "pair": [
-          12,
-          37
-        ],
-        "observed": 42,
-        "z": 2.646
-      },
-      {
-        "pair": [
-          10,
-          45
-        ],
-        "observed": 42,
-        "z": 2.646
-      },
-      {
-        "pair": [
-          8,
-          36
-        ],
-        "observed": 42,
-        "z": 2.646
+        "z": 2.832
       },
       {
         "pair": [
@@ -197,7 +165,7 @@
           49
         ],
         "observed": 14,
-        "z": -2.645
+        "z": -2.647
       },
       {
         "pair": [
@@ -205,7 +173,55 @@
           28
         ],
         "observed": 14,
-        "z": -2.645
+        "z": -2.647
+      },
+      {
+        "pair": [
+          16,
+          41
+        ],
+        "observed": 42,
+        "z": 2.643
+      },
+      {
+        "pair": [
+          12,
+          37
+        ],
+        "observed": 42,
+        "z": 2.643
+      },
+      {
+        "pair": [
+          10,
+          45
+        ],
+        "observed": 42,
+        "z": 2.643
+      },
+      {
+        "pair": [
+          8,
+          36
+        ],
+        "observed": 42,
+        "z": 2.643
+      },
+      {
+        "pair": [
+          17,
+          35
+        ],
+        "observed": 15,
+        "z": -2.458
+      },
+      {
+        "pair": [
+          9,
+          43
+        ],
+        "observed": 15,
+        "z": -2.458
       },
       {
         "pair": [
@@ -213,7 +229,7 @@
           49
         ],
         "observed": 41,
-        "z": 2.457
+        "z": 2.454
       },
       {
         "pair": [
@@ -221,7 +237,7 @@
           43
         ],
         "observed": 41,
-        "z": 2.457
+        "z": 2.454
       },
       {
         "pair": [
@@ -229,7 +245,7 @@
           33
         ],
         "observed": 41,
-        "z": 2.457
+        "z": 2.454
       },
       {
         "pair": [
@@ -237,23 +253,7 @@
           15
         ],
         "observed": 41,
-        "z": 2.457
-      },
-      {
-        "pair": [
-          7,
-          21
-        ],
-        "observed": 41,
-        "z": 2.457
-      },
-      {
-        "pair": [
-          2,
-          26
-        ],
-        "observed": 41,
-        "z": 2.457
+        "z": 2.454
       }
     ],
     "note": "配對非獨立，chi2 為近似統計量；p 由 Monte Carlo 校準；top_deviations 供人工檢視離群配對"
@@ -376,9 +376,9 @@
         "df": 48
       },
       "2026": {
-        "n_draws": 113,
-        "chi2": 44.42477876106195,
-        "p_value": 0.42862854858056776,
+        "n_draws": 114,
+        "chi2": 42.9766081871345,
+        "p_value": 0.4926029588164734,
         "df": 48
       }
     },
